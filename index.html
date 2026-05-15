@@ -1077,7 +1077,7 @@
   <!-- Navigation -->
   <nav id="navbar">
     <div class="nav-inner">
-      <a href="/" class="gradient-text" style="font-size: 1.25rem; font-weight: 700; text-decoration: none;">Iniya S</a>
+      <a href="#hero" class="gradient-text" style="font-size: 1.25rem; font-weight: 700; text-decoration: none; cursor: pointer;" onclick="event.preventDefault(); document.getElementById('hero').scrollIntoView({ behavior: 'smooth' });">Iniya S</a>
       <div class="nav-links">
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
@@ -1111,7 +1111,7 @@
   </div>
 
   <!-- Hero Section -->
-  <section class="hero">
+  <section id="hero" class="hero">
     <div class="hero-content">
       <div class="availability-badge">
         <span class="ping-dot">
@@ -1571,8 +1571,8 @@
               <span class="cert-skill">Figma</span>
             </div>
             <a href="https://v2.zenclass.in/certificateDownload/AvV7QFPwkgghjCjn?download=true" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Download Certificate
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              View Certificate
             </a>
           </div>
         </div>
@@ -1600,6 +1600,20 @@
             <div class="contact-card-info">
               <p class="contact-card-label">Email</p>
               <p class="contact-card-value">iniya2443@gmail.com</p>
+            </div>
+            <div class="contact-card-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+          </a>
+          
+          <!-- WhatsApp -->
+          <a href="https://wa.me/916379807465" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-icon" style="background: linear-gradient(135deg, #22c55e, #16a34a);">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <p class="contact-card-label">WhatsApp</p>
+              <p class="contact-card-value">6379807465</p>
             </div>
             <div class="contact-card-arrow">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
